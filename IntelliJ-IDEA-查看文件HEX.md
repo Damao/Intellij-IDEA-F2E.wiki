@@ -1,5 +1,5 @@
 ### 插件说明
-名称：**HexView**
+名称：**HexView**  
 有时我们需要查看文件的HEX格式，Sublime Text 2 可以用插件来实现，同样IDEA也有此类插件，enjoy~
 
 ### 插件地址：
