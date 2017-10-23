@@ -8,3 +8,4 @@
 此问题经过实践发现，是在IDEA的tomcat配置时，将tomcat的路径的最后，多增加了一个·/·引起的，将·/·删除即可解决 
 
 ![tomcat报错问题解决](https://raw.github.com/novawoo/Intellij-IDEA-F2E/master/startup/solve-tomcat-error.png)
+...
